@@ -1,158 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alnas | My Portfolio</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f4f9;
-            color: #333;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7fc;
+    color: #29243b;
+    line-height: 1.6;
+}
 
-        header {
-            background: #26345c;
-            color: white;
-            text-align: center;
-            padding: 45px 15px;
-        }
+header {
+    background: #29213f;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
 
-        nav {
-            background: #17213d;
-            padding: 15px;
-            text-align: center;
-        }
+.logo {
+    font-size: 25px;
+    color: #e3b8ff;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
 
-        section {
-            background: white;
-            padding: 25px;
-            margin: 20px auto;
-            max-width: 850px;
-            border-radius: 10px;
-        }
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #eee1ff, #f8e8f0);
+}
 
-        h2 {
-            color: #26345c;
-        }
+.hero h1 {
+    font-size: 42px;
+    color: #392451;
+}
 
-        .skills span {
-            display: inline-block;
-            background: #e1e8ff;
-            padding: 10px 15px;
-            margin: 5px;
-            border-radius: 5px;
-        }
+.hero h2 {
+    color: #8054a1;
+    margin: 10px;
+}
 
-        .project {
-            background: #f1f3f9;
-            padding: 15px;
-            margin: 10px 0;
-            border-radius: 6px;
-        }
+.hero p {
+    max-width: 600px;
+    margin: 15px auto;
+}
 
-        a {
-            color: #3155a4;
-        }
+section {
+    padding: 55px 8%;
+}
 
-        footer {
-            background: #17213d;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+.section-title {
+    text-align: center;
+    color: #51366c;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.about {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+}
+
+.skills, .projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill, .project {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+    text-align: center;
+}
+
+.skill {
+    width: 130px;
+    font-weight: bold;
+    color: #70458b;
+}
+
+.project {
+    flex: 1 1 220px;
+    max-width: 300px;
+}
+
+.project h3 {
+    color: #70458b;
+    margin-bottom: 10px;
+}
+
+.education {
+    text-align: center;
+}
+
+.contact {
+    text-align: center;
+    background: #eee5f5;
+}
+
+.contact a {
+    color: #70458b;
+    font-weight: bold;
+}
+
+footer {
+    background: #29213f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-    <h1>Welcome to My Portfolio</h1>
-    <p>Computer Science Student | Aspiring Developer</p>
+    <h2 class="logo">My Portfolio</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
+<div class="hero" id="home">
+    <h1>Hello, I'm Alnas</h1>
+    <h2>Computer Science Student</h2>
+    <p>
+        Welcome to my personal portfolio.
+        I am passionate about technology,
+        programming and web development.
+    </p>
+</div>
 
 <section id="about">
-    <h2>About Me</h2>
-    <p>Hello! I am a Computer Science student
-    interested in web development and technology.
-    I enjoy learning new skills and creating projects.</p>
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            I am a Bachelor of Science in Computer Science
+            student at Assumption College Autonomous,
+            Changanassery. I enjoy exploring new technologies
+            and developing creative solutions.
+        </p>
+    </div>
 </section>
 
-<section id="education">
-    <h2>Education</h2>
-    <p>Bachelor of Science in Computer Science</p>
+<section class="education">
+    <h2 class="section-title">Education</h2>
+    <h3>BSc Computer Science</h3>
     <p>Assumption College Autonomous, Changanassery</p>
 </section>
 
 <section id="skills">
-    <h2>My Skills</h2>
+    <h2 class="section-title">My Skills</h2>
     <div class="skills">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>Python</span>
-        <span>Java</span>
-        <span>C</span>
-        <span>C++</span>
-        <span>SQL</span>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">C</div>
+        <div class="skill">C++</div>
+        <div class="skill">SQL</div>
     </div>
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
 
-    <div class="project">
-        <h3>HTML Recipe Blog</h3>
-        <p>Accessible recipe blog using semantic HTML.</p>
-    </div>
+        <div class="project">
+            <h3>Recipe Blog</h3>
+            <p>An accessible recipe blog using semantic HTML.</p>
+        </div>
 
-    <div class="project">
-        <h3>CSS Pricing Boxes</h3>
-        <p>Responsive pricing layout using CSS.</p>
-    </div>
+        <div class="project">
+            <h3>Pricing Boxes</h3>
+            <p>A responsive pricing layout using CSS.</p>
+        </div>
 
-    <div class="project">
-        <h3>SQL Stock Management</h3>
-        <p>SQL query to identify low-stock products.</p>
-    </div>
+        <div class="project">
+            <h3>Stock Management</h3>
+            <p>SQL query for identifying low-stock products.</p>
+        </div>
 
-    <div class="project">
-        <h3>AI Meeting Summary</h3>
-        <p>AI prompt for organizing meeting notes.</p>
+        <div class="project">
+            <h3>AI Meeting Summary</h3>
+            <p>A structured AI prompt for meeting notes.</p>
+        </div>
+
     </div>
 </section>
 
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>GitHub:
-        <a href="https://github.com/alnasnisthar3-commits">
-        Visit My GitHub Profile</a>
-    </p>
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>GitHub Profile:</p>
+    <a href="https://github.com/alnasnisthar3-commits">
+        Visit My GitHub
+    </a>
 </section>
 
 <footer>
-    <p>© 2026 My Personal Portfolio</p>
+    <p>© 2026 Alnas | Personal Portfolio</p>
 </footer>
 
 </body>
 </html>
+
+
 
